@@ -373,3 +373,14 @@ section { padding: 96px 0; }
 @media (max-width: 900px) {
   .material-grid, .usp-grid { grid-template-columns: 1fr; }
 }
+
+@media (max-width: 560px) {
+  .doc-bar { gap: 10px; }
+  .doc-bar .logo__text { font-size: 17px; }
+  .doc-bar .logo__suffix, .doc-bar .logo__text .suffix { display: none; }
+  .doc-bar__actions { gap: 6px; }
+  .doc-bar__actions .btn--sm { padding: 8px 10px; font-size: 13px; }
+}
+@media (max-width: 400px) {
+  .doc-bar__actions .btn--sm[href="index.html"]:not(:only-child) { display: none; }
+}

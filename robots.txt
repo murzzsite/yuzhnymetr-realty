@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /yuzhnymetr-realty/materials.html
+Disallow: /yuzhnymetr-realty/scripts.html
+Disallow: /yuzhnymetr-realty/presentation.html
+Disallow: /yuzhnymetr-realty/outreach.html
+Sitemap: https://murzzsite.github.io/yuzhnymetr-realty/sitemap.xml

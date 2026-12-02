@@ -322,6 +322,9 @@ section { padding: 96px 0; }
 }
 @media (max-width: 560px) {
   .header__phone span.txt { display: none; }
+  .header__actions { gap: 12px; }
+  .header__actions .btn--primary { display: none; }
+  .logo__text .suffix { display: none; }
   .hero__ctas { flex-direction: column; }
   .hero__ctas .btn { width: 100%; }
   .steps { grid-template-columns: 1fr; }
